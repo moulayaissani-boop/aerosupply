@@ -5,18 +5,19 @@
   Repères Markdown : une ligne qui commence par # est un titre ; une ligne qui commence par - est une puce.
 -->
 
-# [Titre de ton projet]
+# AeroSupply – Analyse des importations françaises de pièces de moteurs aéronautiques
 
-<!-- Une phrase qui dit ce que fait ton projet. Exemple : « Prévoir la production de 6 boulangeries selon la météo pour réduire les invendus. » -->
-[Ton projet en une phrase.]
 
+Analyser l’évolution de la répartition des importations françaises par pays fournisseur afin de prioriser la recherche de sources d’approvisionnement alternatives.
 ## 1. Le problème
 
-<!-- Reprends ta fiche projet : le contexte en 2 ou 3 phrases, la question centrale, l'utilisateur. -->
-- **Contexte** : [la situation et le problème constaté]
-- **Question centrale** : [Comment … pour … ?]
-- **Utilisateur** : [qui prend une décision grâce au projet]
+- **Contexte** : AeroSupply est un équipementier aéronautique fictif implanté en France. L’entreprise souhaite suivre l’évolution de la répartition géographique des importations françaises de pièces de moteurs aéronautiques afin d’anticiper les risques liés à une forte concentration des approvisionnements. Les données douanières permettent d’analyser les importations françaises, mais ne permettent pas de connaître la répartition des achats propres à AeroSupply.
 
+- **Question centrale** : Comment analyser et comparer l’évolution de la répartition des importations françaises de pièces de moteurs, de pneumatiques et de trains d’atterrissage aéronautiques par pays fournisseur ?
+
+  Pour prioriser la recherche de sources d’approvisionnement alternatives.
+
+- **Utilisateur** : Le responsable des achats stratégiques d’AeroSupply utilise les indicateurs pour orienter ses recherches de fournisseurs alternatifs, après avoir confronté les résultats aux données internes de l’entreprise (commandes, stocks et fournisseurs).
 ## 2. Les données
 
 <!-- Une ligne par source envisagée, comme dans ta fiche projet. -->
